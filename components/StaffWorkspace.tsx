@@ -381,7 +381,7 @@ export function StaffWorkspace() {
                     >
                       ยอดบิล (บาท)
                     </label>
-                    <div className="flex gap-2">
+                    <div className="flex flex-col gap-2 sm:flex-row">
                       <input
                         id="bill-amount"
                         type="number"
@@ -391,12 +391,12 @@ export function StaffWorkspace() {
                         value={billAmount}
                         onChange={(e) => setBillAmount(e.target.value)}
                         placeholder="เช่น 150"
-                        className="min-h-[44px] flex-1 rounded-xl border border-stone-300 bg-white px-3 text-base text-[#2c1e16] focus:border-amber-600 focus:outline-none"
+                        className="min-h-[44px] w-full min-w-0 rounded-xl border border-stone-300 bg-white px-3 text-base text-[#2c1e16] focus:border-amber-600 focus:outline-none sm:flex-1"
                       />
                       <button
                         type="button"
                         onClick={handleAutoCalcPoints}
-                        className="flex min-h-[44px] shrink-0 items-center gap-1 rounded-xl border border-amber-300 bg-amber-50 px-3 text-xs font-semibold text-amber-900 hover:bg-amber-100"
+                        className="flex min-h-[44px] w-full items-center justify-center gap-1 whitespace-nowrap rounded-xl border border-amber-300 bg-amber-50 px-3 text-xs font-semibold text-amber-900 hover:bg-amber-100 sm:w-auto sm:shrink-0"
                       >
                         <Calculator className="h-3.5 w-3.5" />
                         <span>ทุก {BAHT_PER_POINT} บ. = 1 แต้ม</span>
